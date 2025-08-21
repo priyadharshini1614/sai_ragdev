@@ -1,0 +1,16 @@
+# Core dependencies for SAP iFlow Embeddings Pipeline
+pandas>=2.0.0
+numpy>=1.24.0
+tqdm>=4.65.0
+python-dotenv>=1.0.0
+psycopg2-binary>=2.9.0
+
+# AI/ML Libraries
+torch>=2.0.0
+transformers>=4.30.0
+sentence-transformers>=2.2.0
+openai>=0.27.0
+
+# Optional: For better performance
+accelerate>=0.20.0
+safetensors>=0.3.0
